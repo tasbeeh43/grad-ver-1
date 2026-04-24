@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DentScan - Add Patient</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="auth-card auth-card-wide">
+      <a href="doctor-dashboard.html" class="auth-logo" aria-label="Back to dashboard">
+        <img src="images/logo.png" alt="DentScan Logo">
+      </a>
+
+      <h1>Add New Patient</h1>
+      <p class="subtitle">Enter patient data to create a new record</p>
+
+      <form class="auth-form" action="#" method="post">
+        <div class="grid-2">
+          <div>
+            <label for="patientName">Full Name</label>
+            <input id="patientName" name="patientName" type="text" placeholder="tasbeeh mamdouh" required>
+          </div>
+          <div>
+            <label for="patientEmail">Email Address</label>
+            <input id="patientEmail" name="patientEmail" type="email" placeholder="patient@example.com" required>
+          </div>
+
+          <div>
+            <label for="patientPhone">Phone Number</label>
+            <input id="patientPhone" name="patientPhone" type="tel" placeholder="+20 100 000 0000" required>
+          </div>
+          <div>
+            <label for="patientDob">Date of Birth</label>
+            <input id="patientDob" name="patientDob" type="date" required>
+          </div>
+        </div>
+
+        <label for="patientGender">Gender</label>
+        <select id="patientGender" name="patientGender" required>
+          <option value="" selected disabled>Select Gender</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+        </select>
+
+        <label for="patientAddress">Address</label>
+        <input id="patientAddress" name="patientAddress" type="text" placeholder="mansoura,egypt" required>
+
+        <label for="caseNotes">Case Notes</label>
+        <input id="caseNotes" name="caseNotes" type="text" placeholder="Initial diagnosis / treatment notes">
+
+        <button type="submit" class="auth-btn">Add Patient</button>
+      </form>
+
+      <p class="switch-text">
+        <a href="doctor-dashboard.html">Back to Dashboard</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
